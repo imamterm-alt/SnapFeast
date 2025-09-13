@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnapFeast - Доставка еды</title>
+    <style>
+        /* Стили для минимализма и в духе логотипа */
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', 'Open Sans', sans-serif;
+            color: #fff;
+            height: 100%;
+        }
+
+        .hero-banner {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('phon.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            width: 100%;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 24px;
+            line-height: 1.2;
+            color: #fff;
+            text-transform: uppercase;
+        }
+
+        .logo-snap {
+            font-size: 28px;
+        }
+
+        .logo-feast {
+            font-size: 24px;
+        }
+
+        .logo-sub {
+            font-size: 10px;
+            letter-spacing: 1px;
+            opacity: 0.8;
+            margin-top: -2px;
+        }
+
+        .phone {
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            max-width: 650px;
+            margin-top: -60px;
+        }
+
+        h1 {
+            font-size: 2.8em;
+            font-weight: 700;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            line-height: 1.5;
+            margin-bottom: 35px;
+            opacity: 0.95;
+            font-weight: 400;
+        }
+
+        .cta-button {
+            background-color: #E73C17;
+            color: white;
+            padding: 16px 40px;
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            align-self: flex-start;
+            transition: background-color 0.3s ease;
+            letter-spacing: 0.5px;
+        }
+
+        .cta-button:hover {
+            background-color: #c53212;
+        }
+
+        /* Адаптивность для мобильных */
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            
+            .phone {
+                margin-top: 15px;
+                order: 3;
+                width: 100%;
+            }
+            
+            h1 {
+                font-size: 2.2em;
+            }
+            
+            .subtitle {
+                font-size: 1em;
+            }
+            
+            .content {
+                text-align: center;
+                align-items: center;
+            }
+            
+            .cta-button {
+                align-self: center;
+            }
+        }
+    </style>
+    <!-- Подключение шрифтов -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="hero-banner">
+        <div class="header">
+            <div class="logo">
+                <div class="logo-snap">SNAP</div>
+                <div class="logo-feast">FEAST</div>
+                <div class="logo-sub">food delivery</div>
+            </div>
+            <div class="phone">+7 (989) 889-52-49</div>
+        </div>
+
+        <div class="content">
+            <h1>Узнаваемый вкус, безупречное качество, высочайший уровень сервиса. Это — SnapFeast.</h1>
+            <p class="subtitle">Наши рецепты, наша моцарелла и наши принципы — это гарантия вашего идеального заказа. Дербент и окрестности выбирают гастрономическое совершенство.</p>
+            <a href="#" class="cta-button">Посмотреть каталог</a>
+        </div>
+    </section>
+</body>
+</html>
